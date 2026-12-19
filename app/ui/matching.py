@@ -169,7 +169,6 @@ class MatchingPage(ttk.Frame):
 
         self.save_report(payload)
         self.status_label.config(text='报告已生成并保存。', foreground=COLORS['success'])
-        self.refresh()
 
     def save_report(self, report):
         job_id = self.job_options.get(self.job_var.get())
@@ -192,8 +191,12 @@ class MatchingPage(ttk.Frame):
         )
         self.app.db.conn.commit()
         self.selected_report_id = cur.lastrowid
-        self.tree.selection_set(str(self.selected_report_id))
         self.set_report_text(format_report(report))
+        self.refresh()
+        report_iid = str(self.selected_report_id)
+        if self.tree.exists(report_iid):
+            self.tree.selection_set(report_iid)
+            self.tree.see(report_iid)
 
     def on_select(self, _event=None):
         selection = self.tree.selection()

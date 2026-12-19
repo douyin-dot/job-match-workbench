@@ -49,7 +49,8 @@ class SettingsPage(ttk.Frame):
         ttk.Label(info, text=f'配置文件：{CONFIG_PATH}', wraplength=900).pack(anchor='w')
         ttk.Label(
             info,
-            text='常见配置：DeepSeek 使用 https://api.deepseek.com/v1 和 deepseek-chat；'
+            text='常见配置：硅基流动可使用 https://api.siliconflow.cn/v1 和 THUDM/GLM-4-9B-0414；'
+                 'DeepSeek 使用 https://api.deepseek.com/v1 和 deepseek-chat；'
                  '本地 Ollama 可使用 http://localhost:11434/v1，API Key 留空，模型名按本地已拉取模型填写。',
             foreground=COLORS['muted'],
             wraplength=900,
