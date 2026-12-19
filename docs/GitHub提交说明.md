@@ -1,27 +1,28 @@
 # GitHub 提交说明
 
-当前环境未检测到 Git 命令，且 GitHub 远程仓库需要使用你本人的账号授权，因此不能直接替你创建远程仓库或推送。请在安装 Git 后按以下步骤操作。
+当前仓库已完成首次推送，远程地址为：
 
-## 一、安装并初始化
+`git@github.com:douyin-dot/job-match-workbench.git`
 
-1. 安装 Git for Windows：https://git-scm.com/download/win
-2. 打开 PowerShell，进入项目目录：
+对应网页地址：https://github.com/douyin-dot/job-match-workbench
+
+## 一、后续提交
+
+打开 PowerShell，进入项目目录：
 
 ```powershell
 cd "C:\Users\丁岳\Doubao\chats\2026-12-19\new-chat\job-match-workbench"
-git init
+git status
 git add .
-git commit -m "初始版本：数智求职匹配工作台"
+git commit -m "说明本次真实修改内容"
+git push
 ```
 
-## 二、创建 GitHub 仓库并推送
-
-1. 在 GitHub 网页端新建空仓库，例如 `job-match-workbench`。
-2. 按网页提示执行：
+如果更换电脑或重新配置远程地址，可执行：
 
 ```powershell
 git branch -M main
-git remote add origin https://github.com/你的用户名/job-match-workbench.git
+git remote add origin git@github.com:douyin-dot/job-match-workbench.git
 git push -u origin main
 ```
 

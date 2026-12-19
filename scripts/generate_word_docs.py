@@ -282,7 +282,7 @@ def build_main_doc():
 
     add_h1(doc, '五、源码与视频')
     add_table(doc, ['提交物', '链接或位置', '提交前状态'], [
-        ['GitHub 源码仓库', 'https://github.com/你的用户名/job-match-workbench', '需创建公开或按课程要求授权的仓库并推送代码。'],
+        ['GitHub 源码仓库', 'https://github.com/douyin-dot/job-match-workbench', '源码已完成首次推送，后续结合真实修改补充提交记录。'],
         ['演示视频', '待上传至网盘或课程平台后替换链接', '需本人录制并出声讲解，时长不超过 3 分钟。'],
         ['安装包', 'dist/数智求职匹配工作台/', '需在 Windows 本机执行打包脚本并验证 EXE。'],
     ], [3.2, 7.0, 4.8])
