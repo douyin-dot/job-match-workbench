@@ -1,18 +1,18 @@
-#define MyAppName "JobMatchWorkbench"
-#define MyAppVersion "1.0.0"
-#define MyAppPublisher "Ding Yue"
-#define MyAppExeName "JobMatchWorkbench.exe"
+﻿#define MyAppName "数智求职匹配工作台"
+#define MyAppVersion "1.1.0"
+#define MyAppPublisher "丁岳"
+#define MyAppExeName "数智求职匹配工作台.exe"
 
 [Setup]
 AppId={{72A67EC2-5F7F-4743-8F43-00182D8EAC2C}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
-DefaultDirName={autopf}\{#MyAppName}
+DefaultDirName={autopf}\JobMatchWorkbench
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
 OutputDir=..\release
-OutputBaseFilename=JobMatchWorkbench-Setup
+OutputBaseFilename=数智求职匹配工作台-安装程序
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
@@ -23,14 +23,14 @@ ArchitecturesInstallIn64BitMode=x64compatible
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
-Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription: "Additional options:"
+Name: "desktopicon"; Description: "创建桌面快捷方式"; GroupDescription: "附加选项:"
 
 [Files]
-Source: "..\dist\JobMatchWorkbench\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\dist\数智求职匹配工作台\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
-Name: "{group}\Uninstall {#MyAppName}"; Filename: "{uninstallexe}"
+Name: "{group}\卸载 {#MyAppName}"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
 [Run]
